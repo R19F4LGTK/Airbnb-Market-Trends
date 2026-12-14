@@ -1,0 +1,73 @@
+borough,neighbourhood,listings,median_price,share_entire,median_days_since_review,cluster,segment
+Brooklyn,Bay Ridge,83,89.0,0.5060240963855421,16.0,1,Value: high turnover
+Brooklyn,Bedford-Stuyvesant,2206,85.0,0.48322756119673616,19.0,3,High-volume hubs
+Brooklyn,Boerum Hill,80,150.0,0.775,29.0,0,Premium core
+Brooklyn,Borough Park,95,56.0,0.2,29.0,2,Value: slower turnover
+Brooklyn,Brooklyn Heights,70,150.0,0.7857142857142857,25.0,0,Premium core
+Brooklyn,Bushwick,1199,70.0,0.3311092577147623,21.0,3,High-volume hubs
+Brooklyn,Canarsie,110,82.5,0.5545454545454546,16.0,1,Value: high turnover
+Brooklyn,Carroll Gardens,116,150.0,0.7758620689655172,20.5,0,Premium core
+Brooklyn,Clinton Hill,282,134.5,0.6276595744680851,28.5,0,Premium core
+Brooklyn,Crown Heights,752,95.0,0.5611702127659575,19.5,3,High-volume hubs
+Brooklyn,Cypress Hills,109,70.0,0.43119266055045874,16.0,1,Value: high turnover
+Brooklyn,East Flatbush,323,79.0,0.43962848297213625,19.0,1,Value: high turnover
+Brooklyn,East New York,174,75.0,0.47701149425287354,19.0,1,Value: high turnover
+Brooklyn,Flatbush,295,75.0,0.4542372881355932,18.0,1,Value: high turnover
+Brooklyn,Fort Greene,248,133.0,0.6370967741935484,21.5,0,Premium core
+Brooklyn,Gowanus,137,130.0,0.5985401459854015,16.0,1,Value: high turnover
+Brooklyn,Greenpoint,479,122.0,0.6221294363256785,29.0,0,Premium core
+Brooklyn,Kensington,80,65.0,0.3375,27.0,2,Value: slower turnover
+Brooklyn,Midwood,51,75.0,0.5098039215686274,26.0,2,Value: slower turnover
+Brooklyn,Park Slope,229,150.0,0.7685589519650655,23.0,0,Premium core
+Brooklyn,Prospect Heights,169,125.0,0.5857988165680473,23.0,0,Premium core
+Brooklyn,Prospect-Lefferts Gardens,292,85.0,0.523972602739726,23.0,2,Value: slower turnover
+Brooklyn,Red Hook,50,116.0,0.68,24.0,0,Premium core
+Brooklyn,Sheepshead Bay,95,61.0,0.3368421052631579,16.0,1,Value: high turnover
+Brooklyn,South Slope,149,143.0,0.7181208053691275,20.0,0,Premium core
+Brooklyn,Sunset Park,215,75.0,0.4511627906976744,23.0,2,Value: slower turnover
+Brooklyn,Williamsburg,1853,120.0,0.5342687533729088,23.0,3,High-volume hubs
+Brooklyn,Windsor Terrace,72,110.0,0.7083333333333334,16.0,1,Value: high turnover
+Manhattan,Chelsea,510,185.0,0.696078431372549,20.0,0,Premium core
+Manhattan,Chinatown,202,146.5,0.6237623762376238,20.0,0,Premium core
+Manhattan,East Harlem,672,100.0,0.43601190476190477,18.0,3,High-volume hubs
+Manhattan,East Village,866,150.0,0.6685912240184757,23.0,3,High-volume hubs
+Manhattan,Financial District,374,220.0,0.8048128342245989,23.5,0,Premium core
+Manhattan,Gramercy,156,162.5,0.717948717948718,19.5,0,Premium core
+Manhattan,Greenwich Village,165,200.0,0.793939393939394,23.0,0,Premium core
+Manhattan,Harlem,1435,90.0,0.41045296167247386,21.0,3,High-volume hubs
+Manhattan,Hell's Kitchen,1119,159.0,0.5549597855227882,19.0,3,High-volume hubs
+Manhattan,Inwood,117,71.0,0.37606837606837606,31.0,2,Value: slower turnover
+Manhattan,Kips Bay,182,164.0,0.7417582417582418,25.0,0,Premium core
+Manhattan,Little Italy,67,139.0,0.6567164179104478,24.0,0,Premium core
+Manhattan,Lower East Side,461,150.0,0.6095444685466378,20.0,3,High-volume hubs
+Manhattan,Midtown,608,198.0,0.7286184210526315,26.0,0,Premium core
+Manhattan,Morningside Heights,111,100.0,0.36936936936936937,28.0,2,Value: slower turnover
+Manhattan,Murray Hill,188,190.0,0.8138297872340425,30.0,0,Premium core
+Manhattan,Nolita,118,175.0,0.6694915254237288,29.0,0,Premium core
+Manhattan,SoHo,191,200.0,0.6649214659685864,22.0,0,Premium core
+Manhattan,Theater District,108,164.5,0.4166666666666667,22.5,2,Value: slower turnover
+Manhattan,Tribeca,61,305.0,0.819672131147541,30.0,0,Premium core
+Manhattan,Upper East Side,839,145.0,0.700834326579261,24.0,3,High-volume hubs
+Manhattan,Upper West Side,775,149.0,0.6193548387096774,24.0,3,High-volume hubs
+Manhattan,Washington Heights,437,72.0,0.3112128146453089,21.0,2,Value: slower turnover
+Manhattan,West Village,358,200.0,0.835195530726257,22.0,0,Premium core
+Queens,Arverne,60,133.5,0.6666666666666666,15.5,1,Value: high turnover
+Queens,Astoria,448,85.0,0.4263392857142857,22.0,3,High-volume hubs
+Queens,Corona,52,40.0,0.19230769230769232,13.5,1,Value: high turnover
+Queens,Ditmars Steinway,173,80.0,0.41040462427745666,22.0,2,Value: slower turnover
+Queens,East Elmhurst,157,59.0,0.29936305732484075,12.0,1,Value: high turnover
+Queens,Elmhurst,155,59.0,0.2838709677419355,21.0,2,Value: slower turnover
+Queens,Flushing,319,60.0,0.2445141065830721,17.0,1,Value: high turnover
+Queens,Forest Hills,72,88.0,0.4166666666666667,23.0,2,Value: slower turnover
+Queens,Jackson Heights,130,66.5,0.3230769230769231,19.0,1,Value: high turnover
+Queens,Jamaica,161,65.0,0.391304347826087,15.0,1,Value: high turnover
+Queens,Long Island City,282,95.0,0.425531914893617,18.0,1,Value: high turnover
+Queens,Maspeth,68,83.0,0.5588235294117647,17.0,1,Value: high turnover
+Queens,Rego Park,72,65.0,0.375,18.5,1,Value: high turnover
+Queens,Richmond Hill,64,65.0,0.375,15.0,1,Value: high turnover
+Queens,Ridgewood,198,60.0,0.3434343434343434,18.5,1,Value: high turnover
+Queens,Springfield Gardens,73,75.0,0.3972602739726027,16.0,1,Value: high turnover
+Queens,St. Albans,58,65.0,0.43103448275862066,16.0,1,Value: high turnover
+Queens,Sunnyside,201,74.0,0.3283582089552239,22.0,2,Value: slower turnover
+Queens,Woodhaven,62,50.0,0.1774193548387097,17.0,1,Value: high turnover
+Queens,Woodside,127,61.0,0.3700787401574803,20.0,1,Value: high turnover
