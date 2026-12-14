@@ -1,0 +1,975 @@
+{
+ "n_listings": 25209,
+ "n_neighbourhoods": 217,
+ "first_reviewed": "2019-01-01",
+ "last_reviewed": "2019-07-09",
+ "nb_private_rooms": 11356,
+ "avg_price": 141.78,
+ "median_price": 105.0,
+ "borough": [
+  {
+   "borough": "Brooklyn",
+   "listings": 10460,
+   "median_price": 95.0,
+   "share_entire": 0.513
+  },
+  {
+   "borough": "Manhattan",
+   "listings": 10322,
+   "median_price": 149.0,
+   "share_entire": 0.598
+  },
+  {
+   "borough": "Queens",
+   "listings": 3456,
+   "median_price": 70.0,
+   "share_entire": 0.386
+  },
+  {
+   "borough": "Bronx",
+   "listings": 697,
+   "median_price": 65.0,
+   "share_entire": 0.374
+  },
+  {
+   "borough": "Staten Island",
+   "listings": 267,
+   "median_price": 71.0,
+   "share_entire": 0.498
+  }
+ ],
+ "room_type_price": [
+  {
+   "borough": "Brooklyn",
+   "Entire home/apt": 145.0,
+   "Private room": 65.0,
+   "Shared room": 35.0
+  },
+  {
+   "borough": "Manhattan",
+   "Entire home/apt": 195.0,
+   "Private room": 90.0,
+   "Shared room": 65.0
+  },
+  {
+   "borough": "Queens",
+   "Entire home/apt": 120.0,
+   "Private room": 58.0,
+   "Shared room": 35.0
+  },
+  {
+   "borough": "Bronx",
+   "Entire home/apt": 100.0,
+   "Private room": 50.0,
+   "Shared room": 28.0
+  },
+  {
+   "borough": "Staten Island",
+   "Entire home/apt": 100.0,
+   "Private room": 50.0,
+   "Shared room": 22.0
+  }
+ ],
+ "monthly": [
+  {
+   "review_month": "2019-01",
+   "listings": 1440,
+   "median_price": 103.0
+  },
+  {
+   "review_month": "2019-02",
+   "listings": 470,
+   "median_price": 99.0
+  },
+  {
+   "review_month": "2019-03",
+   "listings": 820,
+   "median_price": 100.0
+  },
+  {
+   "review_month": "2019-04",
+   "listings": 1456,
+   "median_price": 109.0
+  },
+  {
+   "review_month": "2019-05",
+   "listings": 3695,
+   "median_price": 100.0
+  },
+  {
+   "review_month": "2019-06",
+   "listings": 12596,
+   "median_price": 105.0
+  },
+  {
+   "review_month": "2019-07",
+   "listings": 4725,
+   "median_price": 109.0
+  }
+ ],
+ "keywords": [
+  {
+   "keyword": "room",
+   "premium_pct": -0.48,
+   "listings": 5240
+  },
+  {
+   "keyword": "shared",
+   "premium_pct": -0.443,
+   "listings": 222
+  },
+  {
+   "keyword": "private",
+   "premium_pct": -0.316,
+   "listings": 4148
+  },
+  {
+   "keyword": "cozy",
+   "premium_pct": -0.227,
+   "listings": 2798
+  },
+  {
+   "keyword": "subway",
+   "premium_pct": -0.19,
+   "listings": 642
+  },
+  {
+   "keyword": "bed",
+   "premium_pct": -0.057,
+   "listings": 1155
+  },
+  {
+   "keyword": "bedroom",
+   "premium_pct": -0.01,
+   "listings": 3949
+  },
+  {
+   "keyword": "spacious",
+   "premium_pct": 0.126,
+   "listings": 1763
+  },
+  {
+   "keyword": "view",
+   "premium_pct": 0.19,
+   "listings": 344
+  },
+  {
+   "keyword": "studio",
+   "premium_pct": 0.29,
+   "listings": 2032
+  },
+  {
+   "keyword": "garden",
+   "premium_pct": 0.386,
+   "listings": 644
+  },
+  {
+   "keyword": "loft",
+   "premium_pct": 0.59,
+   "listings": 1101
+  },
+  {
+   "keyword": "townhouse",
+   "premium_pct": 0.699,
+   "listings": 321
+  },
+  {
+   "keyword": "luxury",
+   "premium_pct": 0.845,
+   "listings": 812
+  },
+  {
+   "keyword": "penthouse",
+   "premium_pct": 0.875,
+   "listings": 195
+  }
+ ],
+ "top_neighbourhoods": [
+  {
+   "neighbourhood": "Tribeca",
+   "borough": "Manhattan",
+   "median_price": 305.0,
+   "listings": 61
+  },
+  {
+   "neighbourhood": "Financial District",
+   "borough": "Manhattan",
+   "median_price": 220.0,
+   "listings": 374
+  },
+  {
+   "neighbourhood": "Greenwich Village",
+   "borough": "Manhattan",
+   "median_price": 200.0,
+   "listings": 165
+  },
+  {
+   "neighbourhood": "SoHo",
+   "borough": "Manhattan",
+   "median_price": 200.0,
+   "listings": 191
+  },
+  {
+   "neighbourhood": "West Village",
+   "borough": "Manhattan",
+   "median_price": 200.0,
+   "listings": 358
+  },
+  {
+   "neighbourhood": "Midtown",
+   "borough": "Manhattan",
+   "median_price": 198.0,
+   "listings": 608
+  },
+  {
+   "neighbourhood": "Murray Hill",
+   "borough": "Manhattan",
+   "median_price": 190.0,
+   "listings": 188
+  },
+  {
+   "neighbourhood": "Chelsea",
+   "borough": "Manhattan",
+   "median_price": 185.0,
+   "listings": 510
+  },
+  {
+   "neighbourhood": "Nolita",
+   "borough": "Manhattan",
+   "median_price": 175.0,
+   "listings": 118
+  },
+  {
+   "neighbourhood": "Theater District",
+   "borough": "Manhattan",
+   "median_price": 164.5,
+   "listings": 108
+  },
+  {
+   "neighbourhood": "Kips Bay",
+   "borough": "Manhattan",
+   "median_price": 164.0,
+   "listings": 182
+  },
+  {
+   "neighbourhood": "Gramercy",
+   "borough": "Manhattan",
+   "median_price": 162.5,
+   "listings": 156
+  }
+ ],
+ "bottom_neighbourhoods": [
+  {
+   "neighbourhood": "Corona",
+   "borough": "Queens",
+   "median_price": 40.0,
+   "listings": 52
+  },
+  {
+   "neighbourhood": "Woodhaven",
+   "borough": "Queens",
+   "median_price": 50.0,
+   "listings": 62
+  },
+  {
+   "neighbourhood": "Borough Park",
+   "borough": "Brooklyn",
+   "median_price": 56.0,
+   "listings": 95
+  },
+  {
+   "neighbourhood": "East Elmhurst",
+   "borough": "Queens",
+   "median_price": 59.0,
+   "listings": 157
+  },
+  {
+   "neighbourhood": "Elmhurst",
+   "borough": "Queens",
+   "median_price": 59.0,
+   "listings": 155
+  },
+  {
+   "neighbourhood": "Flushing",
+   "borough": "Queens",
+   "median_price": 60.0,
+   "listings": 319
+  },
+  {
+   "neighbourhood": "Ridgewood",
+   "borough": "Queens",
+   "median_price": 60.0,
+   "listings": 198
+  },
+  {
+   "neighbourhood": "Sheepshead Bay",
+   "borough": "Brooklyn",
+   "median_price": 61.0,
+   "listings": 95
+  },
+  {
+   "neighbourhood": "Woodside",
+   "borough": "Queens",
+   "median_price": 61.0,
+   "listings": 127
+  },
+  {
+   "neighbourhood": "Kensington",
+   "borough": "Brooklyn",
+   "median_price": 65.0,
+   "listings": 80
+  },
+  {
+   "neighbourhood": "Jamaica",
+   "borough": "Queens",
+   "median_price": 65.0,
+   "listings": 161
+  },
+  {
+   "neighbourhood": "Rego Park",
+   "borough": "Queens",
+   "median_price": 65.0,
+   "listings": 72
+  }
+ ],
+ "models": [
+  {
+   "model": "Baseline (median)",
+   "MAE ($)": 69.877,
+   "Median abs error ($)": 45.5,
+   "R\u00b2 (log price)": -0.013
+  },
+  {
+   "model": "Ridge: location + room type",
+   "MAE ($)": 46.868,
+   "Median abs error ($)": 24.123,
+   "R\u00b2 (log price)": 0.591
+  },
+  {
+   "model": "Ridge: + title text",
+   "MAE ($)": 41.849,
+   "Median abs error ($)": 22.654,
+   "R\u00b2 (log price)": 0.652
+  },
+  {
+   "model": "Random forest: + title text",
+   "MAE ($)": 41.916,
+   "Median abs error ($)": 21.226,
+   "R\u00b2 (log price)": 0.651
+  }
+ ],
+ "cv_r2_mean": 0.657,
+ "cv_r2_std": 0.01,
+ "segments": [
+  {
+   "segment": "Premium core",
+   "neighbourhoods": 23,
+   "median_price": 150.0,
+   "share_entire": 0.719,
+   "avg_listings": 219.652,
+   "days_since_review": 23.5
+  },
+  {
+   "segment": "Value: high turnover",
+   "neighbourhoods": 24,
+   "median_price": 68.25,
+   "share_entire": 0.42,
+   "avg_listings": 136.708,
+   "days_since_review": 16.0
+  },
+  {
+   "segment": "Value: slower turnover",
+   "neighbourhoods": 13,
+   "median_price": 75.0,
+   "share_entire": 0.38,
+   "avg_listings": 162.077,
+   "days_since_review": 23.0
+  },
+  {
+   "segment": "High-volume hubs",
+   "neighbourhoods": 12,
+   "median_price": 110.0,
+   "share_entire": 0.528,
+   "avg_listings": 1052.083,
+   "days_since_review": 21.0
+  }
+ ],
+ "neighbourhoods": [
+  {
+   "neighbourhood": "Bay Ridge",
+   "borough": "Brooklyn",
+   "listings": 83,
+   "median_price": 89.0,
+   "share_entire": 0.506,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Bedford-Stuyvesant",
+   "borough": "Brooklyn",
+   "listings": 2206,
+   "median_price": 85.0,
+   "share_entire": 0.483,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Boerum Hill",
+   "borough": "Brooklyn",
+   "listings": 80,
+   "median_price": 150.0,
+   "share_entire": 0.775,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Borough Park",
+   "borough": "Brooklyn",
+   "listings": 95,
+   "median_price": 56.0,
+   "share_entire": 0.2,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Brooklyn Heights",
+   "borough": "Brooklyn",
+   "listings": 70,
+   "median_price": 150.0,
+   "share_entire": 0.786,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Bushwick",
+   "borough": "Brooklyn",
+   "listings": 1199,
+   "median_price": 70.0,
+   "share_entire": 0.331,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Canarsie",
+   "borough": "Brooklyn",
+   "listings": 110,
+   "median_price": 82.5,
+   "share_entire": 0.555,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Carroll Gardens",
+   "borough": "Brooklyn",
+   "listings": 116,
+   "median_price": 150.0,
+   "share_entire": 0.776,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Clinton Hill",
+   "borough": "Brooklyn",
+   "listings": 282,
+   "median_price": 134.5,
+   "share_entire": 0.628,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Crown Heights",
+   "borough": "Brooklyn",
+   "listings": 752,
+   "median_price": 95.0,
+   "share_entire": 0.561,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Cypress Hills",
+   "borough": "Brooklyn",
+   "listings": 109,
+   "median_price": 70.0,
+   "share_entire": 0.431,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "East Flatbush",
+   "borough": "Brooklyn",
+   "listings": 323,
+   "median_price": 79.0,
+   "share_entire": 0.44,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "East New York",
+   "borough": "Brooklyn",
+   "listings": 174,
+   "median_price": 75.0,
+   "share_entire": 0.477,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Flatbush",
+   "borough": "Brooklyn",
+   "listings": 295,
+   "median_price": 75.0,
+   "share_entire": 0.454,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Fort Greene",
+   "borough": "Brooklyn",
+   "listings": 248,
+   "median_price": 133.0,
+   "share_entire": 0.637,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Gowanus",
+   "borough": "Brooklyn",
+   "listings": 137,
+   "median_price": 130.0,
+   "share_entire": 0.599,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Greenpoint",
+   "borough": "Brooklyn",
+   "listings": 479,
+   "median_price": 122.0,
+   "share_entire": 0.622,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Kensington",
+   "borough": "Brooklyn",
+   "listings": 80,
+   "median_price": 65.0,
+   "share_entire": 0.338,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Midwood",
+   "borough": "Brooklyn",
+   "listings": 51,
+   "median_price": 75.0,
+   "share_entire": 0.51,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Park Slope",
+   "borough": "Brooklyn",
+   "listings": 229,
+   "median_price": 150.0,
+   "share_entire": 0.769,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Prospect Heights",
+   "borough": "Brooklyn",
+   "listings": 169,
+   "median_price": 125.0,
+   "share_entire": 0.586,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Prospect-Lefferts Gardens",
+   "borough": "Brooklyn",
+   "listings": 292,
+   "median_price": 85.0,
+   "share_entire": 0.524,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Red Hook",
+   "borough": "Brooklyn",
+   "listings": 50,
+   "median_price": 116.0,
+   "share_entire": 0.68,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Sheepshead Bay",
+   "borough": "Brooklyn",
+   "listings": 95,
+   "median_price": 61.0,
+   "share_entire": 0.337,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "South Slope",
+   "borough": "Brooklyn",
+   "listings": 149,
+   "median_price": 143.0,
+   "share_entire": 0.718,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Sunset Park",
+   "borough": "Brooklyn",
+   "listings": 215,
+   "median_price": 75.0,
+   "share_entire": 0.451,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Williamsburg",
+   "borough": "Brooklyn",
+   "listings": 1853,
+   "median_price": 120.0,
+   "share_entire": 0.534,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Windsor Terrace",
+   "borough": "Brooklyn",
+   "listings": 72,
+   "median_price": 110.0,
+   "share_entire": 0.708,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Chelsea",
+   "borough": "Manhattan",
+   "listings": 510,
+   "median_price": 185.0,
+   "share_entire": 0.696,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Chinatown",
+   "borough": "Manhattan",
+   "listings": 202,
+   "median_price": 146.5,
+   "share_entire": 0.624,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "East Harlem",
+   "borough": "Manhattan",
+   "listings": 672,
+   "median_price": 100.0,
+   "share_entire": 0.436,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "East Village",
+   "borough": "Manhattan",
+   "listings": 866,
+   "median_price": 150.0,
+   "share_entire": 0.669,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Financial District",
+   "borough": "Manhattan",
+   "listings": 374,
+   "median_price": 220.0,
+   "share_entire": 0.805,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Gramercy",
+   "borough": "Manhattan",
+   "listings": 156,
+   "median_price": 162.5,
+   "share_entire": 0.718,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Greenwich Village",
+   "borough": "Manhattan",
+   "listings": 165,
+   "median_price": 200.0,
+   "share_entire": 0.794,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Harlem",
+   "borough": "Manhattan",
+   "listings": 1435,
+   "median_price": 90.0,
+   "share_entire": 0.41,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Hell's Kitchen",
+   "borough": "Manhattan",
+   "listings": 1119,
+   "median_price": 159.0,
+   "share_entire": 0.555,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Inwood",
+   "borough": "Manhattan",
+   "listings": 117,
+   "median_price": 71.0,
+   "share_entire": 0.376,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Kips Bay",
+   "borough": "Manhattan",
+   "listings": 182,
+   "median_price": 164.0,
+   "share_entire": 0.742,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Little Italy",
+   "borough": "Manhattan",
+   "listings": 67,
+   "median_price": 139.0,
+   "share_entire": 0.657,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Lower East Side",
+   "borough": "Manhattan",
+   "listings": 461,
+   "median_price": 150.0,
+   "share_entire": 0.61,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Midtown",
+   "borough": "Manhattan",
+   "listings": 608,
+   "median_price": 198.0,
+   "share_entire": 0.729,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Morningside Heights",
+   "borough": "Manhattan",
+   "listings": 111,
+   "median_price": 100.0,
+   "share_entire": 0.369,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Murray Hill",
+   "borough": "Manhattan",
+   "listings": 188,
+   "median_price": 190.0,
+   "share_entire": 0.814,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Nolita",
+   "borough": "Manhattan",
+   "listings": 118,
+   "median_price": 175.0,
+   "share_entire": 0.669,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "SoHo",
+   "borough": "Manhattan",
+   "listings": 191,
+   "median_price": 200.0,
+   "share_entire": 0.665,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Theater District",
+   "borough": "Manhattan",
+   "listings": 108,
+   "median_price": 164.5,
+   "share_entire": 0.417,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Tribeca",
+   "borough": "Manhattan",
+   "listings": 61,
+   "median_price": 305.0,
+   "share_entire": 0.82,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Upper East Side",
+   "borough": "Manhattan",
+   "listings": 839,
+   "median_price": 145.0,
+   "share_entire": 0.701,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Upper West Side",
+   "borough": "Manhattan",
+   "listings": 775,
+   "median_price": 149.0,
+   "share_entire": 0.619,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Washington Heights",
+   "borough": "Manhattan",
+   "listings": 437,
+   "median_price": 72.0,
+   "share_entire": 0.311,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "West Village",
+   "borough": "Manhattan",
+   "listings": 358,
+   "median_price": 200.0,
+   "share_entire": 0.835,
+   "segment": "Premium core"
+  },
+  {
+   "neighbourhood": "Arverne",
+   "borough": "Queens",
+   "listings": 60,
+   "median_price": 133.5,
+   "share_entire": 0.667,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Astoria",
+   "borough": "Queens",
+   "listings": 448,
+   "median_price": 85.0,
+   "share_entire": 0.426,
+   "segment": "High-volume hubs"
+  },
+  {
+   "neighbourhood": "Corona",
+   "borough": "Queens",
+   "listings": 52,
+   "median_price": 40.0,
+   "share_entire": 0.192,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Ditmars Steinway",
+   "borough": "Queens",
+   "listings": 173,
+   "median_price": 80.0,
+   "share_entire": 0.41,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "East Elmhurst",
+   "borough": "Queens",
+   "listings": 157,
+   "median_price": 59.0,
+   "share_entire": 0.299,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Elmhurst",
+   "borough": "Queens",
+   "listings": 155,
+   "median_price": 59.0,
+   "share_entire": 0.284,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Flushing",
+   "borough": "Queens",
+   "listings": 319,
+   "median_price": 60.0,
+   "share_entire": 0.245,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Forest Hills",
+   "borough": "Queens",
+   "listings": 72,
+   "median_price": 88.0,
+   "share_entire": 0.417,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Jackson Heights",
+   "borough": "Queens",
+   "listings": 130,
+   "median_price": 66.5,
+   "share_entire": 0.323,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Jamaica",
+   "borough": "Queens",
+   "listings": 161,
+   "median_price": 65.0,
+   "share_entire": 0.391,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Long Island City",
+   "borough": "Queens",
+   "listings": 282,
+   "median_price": 95.0,
+   "share_entire": 0.426,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Maspeth",
+   "borough": "Queens",
+   "listings": 68,
+   "median_price": 83.0,
+   "share_entire": 0.559,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Rego Park",
+   "borough": "Queens",
+   "listings": 72,
+   "median_price": 65.0,
+   "share_entire": 0.375,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Richmond Hill",
+   "borough": "Queens",
+   "listings": 64,
+   "median_price": 65.0,
+   "share_entire": 0.375,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Ridgewood",
+   "borough": "Queens",
+   "listings": 198,
+   "median_price": 60.0,
+   "share_entire": 0.343,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Springfield Gardens",
+   "borough": "Queens",
+   "listings": 73,
+   "median_price": 75.0,
+   "share_entire": 0.397,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "St. Albans",
+   "borough": "Queens",
+   "listings": 58,
+   "median_price": 65.0,
+   "share_entire": 0.431,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Sunnyside",
+   "borough": "Queens",
+   "listings": 201,
+   "median_price": 74.0,
+   "share_entire": 0.328,
+   "segment": "Value: slower turnover"
+  },
+  {
+   "neighbourhood": "Woodhaven",
+   "borough": "Queens",
+   "listings": 62,
+   "median_price": 50.0,
+   "share_entire": 0.177,
+   "segment": "Value: high turnover"
+  },
+  {
+   "neighbourhood": "Woodside",
+   "borough": "Queens",
+   "listings": 127,
+   "median_price": 61.0,
+   "share_entire": 0.37,
+   "segment": "Value: high turnover"
+  }
+ ]
+}
